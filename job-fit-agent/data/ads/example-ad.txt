@@ -1,0 +1,8 @@
+Example ad (made up) to try the importer.
+
+Requirements:
+- Recent graduate in Computer Science or related field. Fresh graduates are welcome.
+- Solid Python and experience building REST APIs with JSON.
+- Familiar with Git, Docker and CI/CD pipelines.
+- Exposure to AWS or Azure is an advantage.
+- Fluent in English.

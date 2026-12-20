@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: jobfit-api
+  data:
+    mongodb:
+      # Overridden by docker-compose (MONGODB_URI). Default works when Mongo runs locally.
+      uri: ${MONGODB_URI:mongodb://localhost:27017/jobfit}
+
+server:
+  port: 8080

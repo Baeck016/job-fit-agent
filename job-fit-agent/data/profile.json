@@ -1,0 +1,39 @@
+[
+  {
+    "_id": "me",
+    "name": "Hyun Woo Baeck",
+    "yearsExperience": 0,
+    "targetRoles": ["Forward Deployed Engineer", "AI Engineer", "DevOps Engineer", "Solutions Engineer"],
+    "languages": [
+      { "name": "English", "level": "native" },
+      { "name": "Korean", "level": "intermediate" },
+      { "name": "Mandarin", "level": "basic" }
+    ],
+    "skills": [
+      { "name": "Python", "level": "strong", "evidence": "MPhil SOM (89% on TIMIT); FYP pipeline; research assistant" },
+      { "name": "JavaScript", "level": "strong", "evidence": "Built most of the church website" },
+      { "name": "React", "level": "strong", "evidence": "Church website front end" },
+      { "name": "MongoDB", "level": "strong", "evidence": "Church website back end" },
+      { "name": "REST APIs", "level": "strong", "evidence": "Fix and manage church site API calls; ProMex portal API calls" },
+      { "name": "JSON", "level": "strong", "evidence": "Church site API data" },
+      { "name": "Git", "level": "strong", "evidence": "Command line pull/merge/deploy; feature -> release -> main" },
+      { "name": "GitHub Actions", "level": "some", "evidence": "Helped write AI code review workflows" },
+      { "name": "CI/CD", "level": "some", "evidence": "Helped set up Netlify build checks, preview deploys, auto-deploy" },
+      { "name": "Debugging", "level": "strong", "evidence": "Troubleshoot live issues via logs and browser console" },
+      { "name": "AI coding tools", "level": "strong", "evidence": "Claude, GitHub Copilot, DeepSeek, opencode" },
+      { "name": "LLM", "level": "some", "evidence": "LLM code review in CI; daily use of LLM tools" },
+      { "name": "Machine Learning", "level": "some", "evidence": "MPhil self-organizing map; IEEE-EMBS BHI paper" },
+      { "name": "NumPy", "level": "some", "evidence": "Final Year Project" },
+      { "name": "SciPy", "level": "some", "evidence": "Final Year Project" },
+      { "name": "Node.js", "level": "some", "evidence": "Sails.js back end on the church site" },
+      { "name": "TypeScript", "level": "some", "evidence": "Self-taught" },
+      { "name": "Java", "level": "some", "evidence": "University course" },
+      { "name": "SQL", "level": "some", "evidence": "University coursework" },
+      { "name": "Authentication", "level": "some", "evidence": "ProMex: user auth with two-factor login" },
+      { "name": "Cloudflare", "level": "some", "evidence": "Migrating WordPress media to R2 (prod and UAT buckets)" },
+      { "name": "Technical writing", "level": "some", "evidence": "Wrote a guideline doc on using site features" },
+      { "name": "Stakeholder communication", "level": "some", "evidence": "Brainstorm features with church staff; lead a small sub-team" },
+      { "name": "AWS", "level": "learning", "evidence": "Studying for AWS Certified Developer - Associate (DVA-C03)" }
+    ]
+  }
+]
